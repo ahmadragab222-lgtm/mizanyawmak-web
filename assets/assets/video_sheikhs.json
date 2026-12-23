@@ -1,0 +1,454 @@
+{
+ "sheikhs": [
+  {
+   "name": "أبو إسحاق الحويني",
+   "channelId": "UC43bHWI3eZwfxOONWdQBi-w",
+   "channelTitle": "الشيخ أبو إسحاق الحويني",
+   "uploads": "UU43bHWI3eZwfxOONWdQBi-w"
+  },
+  {
+   "name": "أحمد العربي",
+   "channelId": "UCF3kYy_SVFZVj5-YbFriKpQ",
+   "channelTitle": "د. أحمد العربي",
+   "uploads": "UUF3kYy_SVFZVj5-YbFriKpQ"
+  },
+  {
+   "name": "أحمد العزب",
+   "channelId": "UCAhQ6OE0QwGmoIKdQFwTn2w",
+   "channelTitle": "أحمد العزب",
+   "uploads": "UUAhQ6OE0QwGmoIKdQFwTn2w"
+  },
+  {
+   "name": "أحمد النقيب",
+   "channelId": "UCRt6WsfUsid7kuDSEMKkCQA",
+   "channelTitle": "الشيخ الدكتور أحمد النقيب - البصيرة نت",
+   "uploads": "UURt6WsfUsid7kuDSEMKkCQA"
+  },
+  {
+   "name": "أحمد جلال",
+   "channelId": "UC_0uQtFsME7ndv8X6j5SvhQ",
+   "channelTitle": "أحمد جلال ( محٌارِب)",
+   "uploads": "UU_0uQtFsME7ndv8X6j5SvhQ"
+  },
+  {
+   "name": "أحمد خليل خير الله",
+   "channelId": "UCaw0icppNaoPXnk2isEyS1A",
+   "channelTitle": "القناة الرسمية للدكتور أحمد خليل خيرالله",
+   "uploads": "UUaw0icppNaoPXnk2isEyS1A"
+  },
+  {
+   "name": "أحمد ديدات",
+   "channelId": "UCOVmF_FyONGFlewOQ8GqBMA",
+   "channelTitle": "Ahmed Deedat || أحمد ديدات",
+   "uploads": "UUOVmF_FyONGFlewOQ8GqBMA"
+  },
+  {
+   "name": "أحمد عبد المنعم",
+   "channelId": "UCDlHNz7RAK0vAl5eIKnXrjg",
+   "channelTitle": "هدى للناس | د. أحمد عبد المنعم",
+   "uploads": "UUDlHNz7RAK0vAl5eIKnXrjg"
+  },
+  {
+   "name": "أحمد فريد",
+   "channelId": "UCsztG2dsqA2vbSb2N5RDFgg",
+   "channelTitle": "Farid - فريد",
+   "uploads": "UUsztG2dsqA2vbSb2N5RDFgg"
+  },
+  {
+   "name": "أمجد سمير",
+   "channelId": "UC_FFy2YxiElNMba-t-6VwTA",
+   "channelTitle": "أمجد سمير",
+   "uploads": "UU_FFy2YxiElNMba-t-6VwTA"
+  },
+  {
+   "name": "أمين الأنصاري",
+   "channelId": "UC6PJYs9Q1IYSPf_vTCPIMsQ",
+   "channelTitle": "الشيخ أمين الأنصارى",
+   "uploads": "UU6PJYs9Q1IYSPf_vTCPIMsQ"
+  },
+  {
+   "name": "الشيخ د. عرفات بن حسن بن جعفر المحمدي",
+   "channelId": "UCBvXEdQKi7Z3UiX3p7yBXTQ",
+   "channelTitle": "Arafatbinhassen عرفات بن حسن المحمدي",
+   "uploads": "UUBvXEdQKi7Z3UiX3p7yBXTQ"
+  },
+  {
+   "name": "المهندس أيمن عبد الرحيم",
+   "channelId": "UCWKeeIAohGMAPnwrTGHty0w",
+   "channelTitle": "المهندس أيمن عبدالرحيم",
+   "uploads": "UUWKeeIAohGMAPnwrTGHty0w"
+  },
+  {
+   "name": "حازم شومان",
+   "channelId": "UCPuLTQ4ftEgpxfdSlN3Guhg",
+   "channelTitle": "د . حازم شومان - Dr . Hazem Shouman",
+   "uploads": "UUPuLTQ4ftEgpxfdSlN3Guhg"
+  },
+  {
+   "name": "حسين عبد الرازق",
+   "channelId": "UCxik2NdZbi-_Zsi16ZBHnng",
+   "channelTitle": "حسين عبد الرازق",
+   "uploads": "UUxik2NdZbi-_Zsi16ZBHnng"
+  },
+  {
+   "name": "خالد الراشد",
+   "channelId": "UCzlegKGuJ7NNt-amwTC6Jhw",
+   "channelTitle": "قناة الشيخ خالد الراشد",
+   "uploads": "UUzlegKGuJ7NNt-amwTC6Jhw"
+  },
+  {
+   "name": "خالد السبت",
+   "channelId": "UCtQPDo5euwFMqId2rHbJIRw",
+   "channelTitle": "الشيخ الدكتور خالد بن عثمان السبت",
+   "uploads": "UUtQPDo5euwFMqId2rHbJIRw"
+  },
+  {
+   "name": "راغب السرجاني",
+   "channelId": "UCCFclvIzI-oqdzQcJ-OOhEg",
+   "channelTitle": "الدكتور راغب السرجاني",
+   "uploads": "UUCFclvIzI-oqdzQcJ-OOhEg"
+  },
+  {
+   "name": "زغلول النجار",
+   "channelId": "UC_l82_MUM7T8UEAOyDwzV0Q",
+   "channelTitle": "د. زغلول النجار Dr. Zaghloul Al Najjar",
+   "uploads": "UU_l82_MUM7T8UEAOyDwzV0Q"
+  },
+  {
+   "name": "سعيد الكملي",
+   "channelId": "UCASAOTD6fMPEg8jmO4nPblQ",
+   "channelTitle": "قناة الشَّيخ سَعيد الكَمَلي",
+   "uploads": "UUASAOTD6fMPEg8jmO4nPblQ"
+  },
+  {
+   "name": "سعيد عبد العظيم",
+   "channelId": "UCUCS9KG0wPuQ1lOSUkB7Jug",
+   "channelTitle": "مريم سعيد عبدالعظيم",
+   "uploads": "UUUCS9KG0wPuQ1lOSUkB7Jug"
+  },
+  {
+   "name": "سفر الحوالي",
+   "channelId": "UC9VlCYC8O9HMF4thzPzRW_w",
+   "channelTitle": "موقع فضيلة الشيخ الدكتور سفر الحوالي",
+   "uploads": "UU9VlCYC8O9HMF4thzPzRW_w"
+  },
+  {
+   "name": "سلمان العودة",
+   "channelId": "UCh27ui808a-K5uqxPY_5bQQ",
+   "channelTitle": "د.سلمان بن فهد العوده",
+   "uploads": "UUh27ui808a-K5uqxPY_5bQQ"
+  },
+  {
+   "name": "سمير مصطفى",
+   "channelId": "UCch6Y4YgssEzMa4Q5zw4xjw",
+   "channelTitle": "قناة الشيخ سمير مصطفى الرسمية",
+   "uploads": "UUch6Y4YgssEzMa4Q5zw4xjw"
+  },
+  {
+   "name": "شريف طه يونس",
+   "channelId": "UCqVL0Y6PX-AT_DB1r5Vy2cw",
+   "channelTitle": "د. شريف طه يونس",
+   "uploads": "UUqVL0Y6PX-AT_DB1r5Vy2cw"
+  },
+  {
+   "name": "صالح الأطرم",
+   "channelId": "UC2q7fZczqnTiPaMtIae-7iA",
+   "channelTitle": "الشيخ صالح الأطرم - رحمه الله -",
+   "uploads": "UU2q7fZczqnTiPaMtIae-7iA"
+  },
+  {
+   "name": "صالح الفوزان",
+   "channelId": "UC33zSaBeWvxCQttkkPknydA",
+   "channelTitle": "دروس معالي الشيخ صالح بن فوزان الفوزان",
+   "uploads": "UU33zSaBeWvxCQttkkPknydA"
+  },
+  {
+   "name": "صالح المغامسي",
+   "channelId": "UCfpli4VHoS12syPkPxHl7XA",
+   "channelTitle": "الشيخ صالح المغامسي",
+   "uploads": "UUfpli4VHoS12syPkPxHl7XA"
+  },
+  {
+   "name": "صلاح سلطان",
+   "channelId": "UC7Aa9yZkBue1VW-UTH_LQlg",
+   "channelTitle": "مؤمن صلاح سلطان-Moamen salah sultan",
+   "uploads": "UU7Aa9yZkBue1VW-UTH_LQlg"
+  },
+  {
+   "name": "عادل نصر",
+   "channelId": "UCsvKKF2EsAM_aiJIdMjIyIQ",
+   "channelTitle": "عادل نصر",
+   "uploads": "UUsvKKF2EsAM_aiJIdMjIyIQ"
+  },
+  {
+   "name": "عبد الحميد كشك",
+   "channelId": "UCrZ3UtzbXNYVl4r2a0xJGxQ",
+   "channelTitle": "قناة الشيخ كشك",
+   "uploads": "UUrZ3UtzbXNYVl4r2a0xJGxQ"
+  },
+  {
+   "name": "عبد الرحمن الصاوي",
+   "channelId": "UCOg5lpbmEz6xGnwSzrXTLPg",
+   "channelTitle": "د.عبد الرحمن الصاوي | القناة الرسمية",
+   "uploads": "UUOg5lpbmEz6xGnwSzrXTLPg"
+  },
+  {
+   "name": "عبد السلام الشويعر",
+   "channelId": "UCKsLY1z0nAXS81p_cmYL00g",
+   "channelTitle": "تراث الشيخ عبد السلام الشويعر",
+   "uploads": "UUKsLY1z0nAXS81p_cmYL00g"
+  },
+  {
+   "name": "عبد العزيز الطريفي",
+   "channelId": "UCjp71xlmHqKM2qT5ksljYoQ",
+   "channelTitle": "الشيخ عبد العزيز الطريفي - Abdulaziz Al-Tarifi",
+   "uploads": "UUjp71xlmHqKM2qT5ksljYoQ"
+  },
+  {
+   "name": "عبد العزيز بن باز",
+   "channelId": "UCGoPMhPtGkqR0qduM6mBNew",
+   "channelTitle": "فتاوى عبد العزيز بن باز",
+   "uploads": "UUGoPMhPtGkqR0qduM6mBNew"
+  },
+  {
+   "name": "عبد الله الغديان",
+   "channelId": "UCleHL3J-q13VVmy7_WwFLCw",
+   "channelTitle": "فضيلة الشيخ عبدالله الغديان - SheikhAlgudayan",
+   "uploads": "UUleHL3J-q13VVmy7_WwFLCw"
+  },
+  {
+   "name": "عبد الله بن سليمان المهنا",
+   "channelId": "UCd7FCtrGKcLm8523OYLrU2w",
+   "channelTitle": "الشيخ عبدالله بن سليمان المهنا",
+   "uploads": "UUd7FCtrGKcLm8523OYLrU2w"
+  },
+  {
+   "name": "عبد الله بن عبد الرحمن الجبرين",
+   "channelId": "UCXaYt91lMOCXWKcCSsGo2fg",
+   "channelTitle": "العلامة الشيخ عبدالله بن جبرين",
+   "uploads": "UUXaYt91lMOCXWKcCSsGo2fg"
+  },
+  {
+   "name": "عبد المحسن الأحمد",
+   "channelId": "UCXuQlnqATqwbZekYT30GG9g",
+   "channelTitle": "عبدالمحسن الأحمد",
+   "uploads": "UUXuQlnqATqwbZekYT30GG9g"
+  },
+  {
+   "name": "عبدالله السبت",
+   "channelId": "UCKf0HAbappEHYizt1moAKug",
+   "channelTitle": "عبدالله السبت",
+   "uploads": "UUKf0HAbappEHYizt1moAKug"
+  },
+  {
+   "name": "علاء حامد",
+   "channelId": "UCwLgnvgp32d8bHtQljXqWeQ",
+   "channelTitle": "Alaa Hamed - علاء حامد",
+   "uploads": "UUwLgnvgp32d8bHtQljXqWeQ"
+  },
+  {
+   "name": "على الحبلي",
+   "channelId": "UCe5njC_XVqvnxwv4SbBSzMA",
+   "channelTitle": "نشر العلم || العلامة علي الحلبي",
+   "uploads": "UUe5njC_XVqvnxwv4SbBSzMA"
+  },
+  {
+   "name": "علي بن عبد الخالق القرني",
+   "channelId": "UCLHzVLDTTX3yCMFY7iufbrQ",
+   "channelTitle": "الشيخ علي عبدالخالق القرني",
+   "uploads": "UULHzVLDTTX3yCMFY7iufbrQ"
+  },
+  {
+   "name": "عمر عبد الكافي",
+   "channelId": "UCKUOmGXE9Ytlc2EzpGqimtw",
+   "channelTitle": "عمر عبد الكافي",
+   "uploads": "UUKUOmGXE9Ytlc2EzpGqimtw"
+  },
+  {
+   "name": "فضيلة الشيخ العلامة عطية محمد سالم رحمه الله تعالى",
+   "channelId": "UCJ_grvjd_g9mhbPYbYoGevw",
+   "channelTitle": "(فتاوى الباب المفتوح)  العلامةمحمد صالح العثيمين",
+   "uploads": "UUJ_grvjd_g9mhbPYbYoGevw"
+  },
+  {
+   "name": "مازن السرساوي",
+   "channelId": "UCc5-MXR7w_EWr450HdZg1mg",
+   "channelTitle": "د. مازن السرساوي",
+   "uploads": "UUc5-MXR7w_EWr450HdZg1mg"
+  },
+  {
+   "name": "محمد إسماعيل المقدم",
+   "channelId": "UC8CDWD5SlCOfhsiX4PcFvkQ",
+   "channelTitle": "الشيخ محمد إسماعيل المقدم",
+   "uploads": "UU8CDWD5SlCOfhsiX4PcFvkQ"
+  },
+  {
+   "name": "محمد الزغبي",
+   "channelId": "UC7t5zlm09M0ObyGLS9x4EEQ",
+   "channelTitle": "محمد الزغبي",
+   "uploads": "UU7t5zlm09M0ObyGLS9x4EEQ"
+  },
+  {
+   "name": "محمد الصاوي",
+   "channelId": "UCdACk2vDO_highbox2B_Vog",
+   "channelTitle": "Mohamed Elsawy-محمد الصاوي",
+   "uploads": "UUdACk2vDO_highbox2B_Vog"
+  },
+  {
+   "name": "محمد العريفي",
+   "channelId": "UCdC_KOXojzyy8eN36X1Wiow",
+   "channelTitle": "مقاطع الشيخ محمد العريفي alarefe",
+   "uploads": "UUdC_KOXojzyy8eN36X1Wiow"
+  },
+  {
+   "name": "محمد الغزالي",
+   "channelId": "UCwNtr_FdmLNWvZc8TOjahbA",
+   "channelTitle": "Mohammed Al-Ghazali - محمد الغزالي",
+   "uploads": "UUwNtr_FdmLNWvZc8TOjahbA"
+  },
+  {
+   "name": "محمد الغليظ",
+   "channelId": "UC55TRQiUKl7bpjdklzrSW5A",
+   "channelTitle": "محمد الغليظ",
+   "uploads": "UU55TRQiUKl7bpjdklzrSW5A"
+  },
+  {
+   "name": "محمد المختار الشنقيطي",
+   "channelId": "UC-iVxB_fhfGIBduALRHgJVA",
+   "channelTitle": "فضيلة الشيخ محمد بن محمد المختار الجكني الشنقيطي",
+   "uploads": "UU-iVxB_fhfGIBduALRHgJVA"
+  },
+  {
+   "name": "محمد بن صالح العثيمين",
+   "channelId": "UCFjzJYgxHjk44AFoEwwgPjg",
+   "channelTitle": "فضيلة الشيخ محمد بن صالح العثيمين",
+   "uploads": "UUFjzJYgxHjk44AFoEwwgPjg"
+  },
+  {
+   "name": "محمد حسان",
+   "channelId": "UCr4Kz8-cozLWzGYa1WICePw",
+   "channelTitle": "القناة الرسمية للشيخ الدكتور محمد حسان",
+   "uploads": "UUr4Kz8-cozLWzGYa1WICePw"
+  },
+  {
+   "name": "محمد خيري",
+   "channelId": "UCSpr80Bhx3FAAbT71Rg4_6Q",
+   "channelTitle": "محمد خيري",
+   "uploads": "UUSpr80Bhx3FAAbT71Rg4_6Q"
+  },
+  {
+   "name": "محمد سيد حاج",
+   "channelId": "UCYECI_cY06D30yBdRJIiVhA",
+   "channelTitle": "محمد سيد حاج",
+   "uploads": "UUYECI_cY06D30yBdRJIiVhA"
+  },
+  {
+   "name": "محمد صالح المنجد",
+   "channelId": "UCEtzpou7x4iq1r8PxSAcZxQ",
+   "channelTitle": "محمد صالح المنجد",
+   "uploads": "UUEtzpou7x4iq1r8PxSAcZxQ"
+  },
+  {
+   "name": "محمد متولي الشعراوي",
+   "channelId": "UCijSEIUA72pyzSNOf_lx5ng",
+   "channelTitle": "القناة الرسمية لفضيلة الشيخ محمد متولي الشعراوي",
+   "uploads": "UUijSEIUA72pyzSNOf_lx5ng"
+  },
+  {
+   "name": "محمد ناصر الدين الألباني",
+   "channelId": "UCDosoRrerhb3ymFAYFkZFvQ",
+   "channelTitle": "فضيلة الشيخ محمد ناصر الدين الألبانيSheikhAlalbany",
+   "uploads": "UUDosoRrerhb3ymFAYFkZFvQ"
+  },
+  {
+   "name": "محمد يعقوب",
+   "channelId": "UCdwmI3CAhNtmtr2Q8n44tlA",
+   "channelTitle": "محمد حسين يعقوب",
+   "uploads": "UUdwmI3CAhNtmtr2Q8n44tlA"
+  },
+  {
+   "name": "محمود المصري",
+   "channelId": "UCQLs3IFVvJ1eFBpA2DDzv-A",
+   "channelTitle": "القناة الرسمية  للشيخ  محمود المصرى",
+   "uploads": "UUQLs3IFVvJ1eFBpA2DDzv-A"
+  },
+  {
+   "name": "مسعد أنور",
+   "channelId": "UCIdpQ5YFWX6So3kWct7QoCg",
+   "channelTitle": "مسعد أنور",
+   "uploads": "UUIdpQ5YFWX6So3kWct7QoCg"
+  },
+  {
+   "name": "مشاري الخراز",
+   "channelId": "UCG6w3_CMVYMLnx9j6XKBLDw",
+   "channelTitle": "مشاري الخراز - Meshari Alkharaz",
+   "uploads": "UUG6w3_CMVYMLnx9j6XKBLDw"
+  },
+  {
+   "name": "مصطفى العدوي",
+   "channelId": "UCYW44APHfIo0GyAO9iosHjQ",
+   "channelTitle": "الشيخ مصطفى العدوي",
+   "uploads": "UUYW44APHfIo0GyAO9iosHjQ"
+  },
+  {
+   "name": "مقبل بن هادي الوادعي",
+   "channelId": "UCaD-VLP3iTAmqBvMAbSJd2A",
+   "channelTitle": "المحدث الإمام مقبل بن هادي الوادعي (الرسمية) ",
+   "uploads": "UUaD-VLP3iTAmqBvMAbSJd2A"
+  },
+  {
+   "name": "ناصر العمر",
+   "channelId": "UCZWpwUNsT26NQNwMnjuQJow",
+   "channelTitle": "الرحال أبو ناصر العمر",
+   "uploads": "UUZWpwUNsT26NQNwMnjuQJow"
+  },
+  {
+   "name": "نبيل العوضي",
+   "channelId": "UCpPZKwayH_pWPF20Ls0hgVw",
+   "channelTitle": "الشيخ نبيل العوضي",
+   "uploads": "UUpPZKwayH_pWPF20Ls0hgVw"
+  },
+  {
+   "name": "هالة سمير",
+   "channelId": "UCH0J6cLZzbHvm7aKeNrWLdA",
+   "channelTitle": "هالة سمير",
+   "uploads": "UUH0J6cLZzbHvm7aKeNrWLdA"
+  },
+  {
+   "name": "هشام عصمت",
+   "channelId": "UC91r0dk-tkV_1S7NrE-W7aw",
+   "channelTitle": "Dr Hesham Esmat",
+   "uploads": "UU91r0dk-tkV_1S7NrE-W7aw"
+  },
+  {
+   "name": "هيثم طلعت",
+   "channelId": "UCLj8UFOcdFrvlh24Lw7jrgA",
+   "channelTitle": "د. هيثم طلعت Dr. Haitham Talaat",
+   "uploads": "UULj8UFOcdFrvlh24Lw7jrgA"
+  },
+  {
+   "name": "وجدي غنيم",
+   "channelId": "UCeFg8uLVTBTSvqFoM-cRQQw",
+   "channelTitle": "غُنيم | Ghoneim",
+   "uploads": "UUeFg8uLVTBTSvqFoM-cRQQw"
+  },
+  {
+   "name": "وحيد عبد السلام بالي",
+   "channelId": "UCP69yCOS-EOn1MMh45JN4Rg",
+   "channelTitle": "الشيخ وحيد عبد السلام بالي",
+   "uploads": "UUP69yCOS-EOn1MMh45JN4Rg"
+  },
+  {
+   "name": "ياسر برهامي",
+   "channelId": "UCNy77_c04KQq82odZa-aNCQ",
+   "channelTitle": "ياسر برهامي",
+   "uploads": "UUNy77_c04KQq82odZa-aNCQ"
+  },
+  {
+   "name": "يوسف القرضاوي",
+   "channelId": "UCWOTHudf0lQh9luydYFZN0w",
+   "channelTitle": "القناة الرسمية لسماحة الإمام يوسف القرضاوي",
+   "uploads": "UUWOTHudf0lQh9luydYFZN0w"
+  }
+ ]
+}
