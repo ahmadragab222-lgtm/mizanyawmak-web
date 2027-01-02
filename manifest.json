@@ -1,7 +1,7 @@
 {
   "name": "ميزان يومك",
   "short_name": "ميزان يومك",
-  "start_url": ".",
+  "start_url": "app.html",
   "scope": ".",
   "display": "standalone",
   "background_color": "#F6F1E7",
